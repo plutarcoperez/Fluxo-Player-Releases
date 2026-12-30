@@ -74,7 +74,7 @@ Tu música es tuya. Fluxo solo la reproduce.
 
 ### Opción 1: Desde GitHub Releases (Recomendada)
 
-1. Ve a la página de [Releases](https://github.com/plutarcoperez/Fluxo-Player/releases)
+1. Ve a la página de [Releases](https://github.com/plutarcoperez/Fluxo-Player-Releases/releases)
 2. Descarga el archivo `Fluxo-vX.X.X.apk` más reciente
 3. Abre el archivo en tu dispositivo Android
 4. Si es la primera vez, acepta "Instalar apps desconocidas"
