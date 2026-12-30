@@ -80,14 +80,6 @@ Tu música es tuya. Fluxo solo la reproduce.
 4. Si es la primera vez, acepta "Instalar apps desconocidas"
 5. ¡Listo! La app te avisará automáticamente cuando haya nuevas versiones
 
-### Opción 2: Compilar desde el código fuente
-
-```bash
-# Clonar el repositorio
-git clone https://github.com/plutarcoperez/Fluxo-Player.git
-
-# Abrir en Android Studio
-cd Fluxo-Player
 # Abrir el proyecto en Android Studio
 
 # Compilar e instalar en tu dispositivo
