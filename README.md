@@ -66,7 +66,6 @@ Tu música es tuya. Fluxo solo la reproduce.
 </table>
 </div>
 
-*Nota: Agrega tus capturas de pantalla en la carpeta `screenshots/` del repositorio*
 
 ---
 
